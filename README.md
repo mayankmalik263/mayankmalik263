@@ -1,16 +1,10 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:4c1d95,100:7c3aed&height=200&section=header&text=Mayank%20Malik&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Full%20Stack%20Developer&descSize=18&descAlignY=58" width="100%" alt="Mayank Malik, AI Engineer and Full Stack Developer" />
+  <img src="./assets/header.svg" width="100%" alt="Mayank Malik, AI Engineer and Full Stack Developer. I build AI products end to end." />
 </p>
 
 <p align="center">
-  <a href="https://mayankmalik.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=620&lines=I+build+AI+products+end+to+end;Multi-agent+systems+%C2%B7+Next.js+%C2%B7+Supabase;Top-2+intern+%40+Newcycl+(IIT+%2F+NIT+cohort);Vice+President+%40+UPES+IET;Open+to+Summer+2027+internships" alt="I build AI products end to end" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://mayankmalik.vercel.app"><img src="https://img.shields.io/badge/Portfolio-mayankmalik.vercel.app-7c3aed?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://mayankmalik.vercel.app"><img src="https://img.shields.io/badge/Portfolio-mayankmalik.vercel.app-D97757?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/mayankmalik263"><img src="https://img.shields.io/badge/LinkedIn-mayankmalik263-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:mayankmalik263@gmail.com"><img src="https://img.shields.io/badge/Email-mayankmalik263%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
@@ -229,11 +223,7 @@ I build **KASA Office**, the internal business system for a home textiles and fu
 ---
 
 <p align="center">
-  <b>If you build in AI, let's talk.</b> Send me a message on <a href="https://www.linkedin.com/in/mayankmalik263">LinkedIn</a> or email <a href="mailto:mayankmalik263@gmail.com">mayankmalik263@gmail.com</a>.
+  <img src="https://komarev.com/ghpvc/?username=mayankmalik263&color=D97757&style=flat-square&label=Profile+views" alt="Profile views" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mayankmalik263&color=7c3aed&style=flat-square&label=Profile+views" alt="Profile views" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:4c1d95,100:0f172a&height=110&section=footer" width="100%" alt="" />
+<a href="mailto:mayankmalik263@gmail.com"><img src="./assets/footer.svg" width="100%" alt="Next commit: your team. If you build in AI, let's talk." /></a>
