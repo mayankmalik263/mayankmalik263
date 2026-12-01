@@ -1,150 +1,76 @@
-# Hi, I'm Mayank Malik 👋
+# Hi, I'm Mayank Malik
 
-**AI/ML Engineering student | Builder | Community Leader**
+**AI Engineer & Full Stack Developer. I build AI products end to end: the model, the backend and the interface that people use.**
 
-B.Tech CSE (AI/ML) @ UPES Dehradun · Class of 2028
-
-Currently interning at **[NewCycl](https://newcycl.com)** — building Rawbin, an electric home composting device — while pursuing the **Data Science & AI Program by IIT Roorkee E&ICT Academy** (March–November 2026).
-
-I like building things that combine technical depth with real-world usability: ML systems, full-stack platforms, and the communities that grow around them.
-
----
-
-## 🌐 Connect
+B.Tech CSE at UPES Dehradun (2024 to 2028) · Data Science & AI Program, E&ICT Academy, IIT Roorkee · Vice President, UPES IET Community
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-mayankmalik.vercel.app-black?style=for-the-badge&logo=vercel&logoColor=white)](https://mayankmalik.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mayankmalik263)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mayankmalik263-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mayankmalik263)
 [![Email](https://img.shields.io/badge/Email-mayankmalik263@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mayankmalik263@gmail.com)
 
 ---
 
-## 🔭 What I'm Working On
+## Now
 
-- **[MASS — Multi-Agent Startup Simulator](https://github.com/mayankmalik263/Mass-Multi-Agent-STARTUP-Simulator-)** — building a multi-agent system where specialized AI agents (CEO, Marketing, Finance, Product, Sales) collaborate to turn a single startup idea into a full business strategy
-- **System Design + DSA in Java** — learning scalable architecture patterns and sharpening algorithmic thinking through hands-on Java implementation
-- **Full-Stack Development** — building real projects with and without AI assistance, covering both MERN and modern Next.js patterns
-
----
-
-## 💻 Tech Stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/sql-%2307405e.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
-
-**Frameworks & Libraries**
-
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=Capacitor&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-**AI / ML**
-
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge&logo=xgboost&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-
-**Databases & Cloud**
-
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
+- **Tech Intern at KASA Traders** (Dubai, hybrid), since November 2026.
+- **Vice President of UPES IET Community**, since July 2026.
+- Building AI agents with Claude, MCP, LangGraph and FastAPI.
+- Open to **Summer 2027 internships** in AI engineering and full stack development.
 
 ---
 
-## 🚀 Featured Projects
+## Featured projects
 
-### [MASS — Multi-Agent Startup Simulator](https://github.com/mayankmalik263/Mass-Multi-Agent-STARTUP-Simulator-) *(Active)*
-A multi-agent system that simulates a real startup team from a single idea. Specialized agents — CEO, Marketing, Finance, Product, and Sales — debate and coordinate to produce a complete business strategy including plans, pricing, roadmaps, and go-to-market output. Built as a hands-on experiment in multi-agent architecture and systems thinking.
+### AI agents and products
 
-`Python` `Multi-Agent Systems` `GenAI`
+| Project | What it does | Stack |
+|---|---|---|
+| **[Parakh](https://github.com/mayankmalik263/parakh)** · [live](https://parakh-xyz.vercel.app) | Your own AI co-founder. Four AI agents plan a startup idea in rupees, plain Python rechecks every number, and a Critic finds the weak points. 110 tests pass. Built for **BharatCode Build League 2026**. | Python, FastAPI, LangGraph, Next.js 16, Supabase |
+| **[Agent Fleet](https://github.com/mayankmalik263/agent-fleet)** | Multi-agent orchestration and observability for Claude Code. A Sonnet orchestrator gives tasks to Haiku and Sonnet subagents. A live dashboard shows every agent, task, message and tool call. | Python, FastAPI, MCP, Next.js, React Flow |
+| **[Outreach Agent](https://github.com/mayankmalik263/outreach-agent)** | AI cold-email agent that you drive from Claude. It finds founders, verifies their emails and writes one personal draft for each. You approve, and your Gmail sends. | Next.js 16, Supabase, MCP, OAuth 2.1, Firecrawl, Gmail API |
+| **[Samiksha](https://github.com/mayankmalik263/Samiksha)** | AI research desk for Indian stocks. A council of AI analysts reads filings, earnings calls and news, argues the bull and bear case, and cites every claim. | Python, FastAPI, Next.js, RAG, Qwen |
+| **[APIx](https://github.com/mayankmalik263/apix-airfare-index)** | A daily, route-level airfare price index for India. It records 30 fares a day (6 routes, 5 booking windows) in place of one monthly CPI number. | Python, FastAPI, SQLite, Playwright, ECharts |
+| **[Waffle Da!](https://github.com/mayankmalik263/waffle-da-express)** · [live](https://waffleda.in) | Ordering web app and mobile app for a live food brand. Live order tracking, push notifications and an admin panel. More than 100 live orders processed. | React, TypeScript, Supabase, Capacitor |
 
----
+### Machine learning and systems
 
-### [Waffle Da! — Brand Website & Ordering App](https://github.com/mayankmalik263/waffle-da-express) · [waffleda.in](https://waffleda.in)
-Freelance project — production-ready ordering platform for a live food brand. Features real-time order tracking, push notifications, a dual-menu system with automatic stall activation during college events, and a full admin dashboard. Has processed 100+ live orders without major operational issues.
-
-`React` `TypeScript` `Supabase` `Capacitor` `Tailwind` `Vite`
-
----
-
-### [Personal Portfolio Website](https://github.com/mayankmalik263/Portfolio-Website) · [mayankmalik.vercel.app](https://mayankmalik.vercel.app) *(Active)*
-Clean, minimal portfolio built with Next.js 14 (App Router), Tailwind CSS, and Shadcn UI. Features a serverless markdown blog via gray-matter and next-mdx-remote, a contact form via Resend, and full responsive + dark mode support. Deployed on Vercel.
-
-`Next.js` `TypeScript` `Tailwind` `Shadcn UI` `Resend`
-
----
-
-### [ML Enhanced Dynamic MAC Protocol Optimization](https://github.com/mayankmalik263/ML-Enhanced-Dynamic-MAC-Protocol-Optimization)
-Physics-aware Discrete Event Simulation framework using SimPy that models Slotted ALOHA and CSMA/CA protocols. A Random Forest classifier dynamically selects the optimal MAC protocol in real time. Reduced collision rates to approximately 0.29% under 17,000+ packets/sec stress tests.
-
-`Python` `SimPy` `Random Forest` `scikit-learn`
+| Project | What it does | Stack |
+|---|---|---|
+| **[AQI Classification](https://github.com/mayankmalik263/ML-Framework-for-Air-Quality-Index-AQI-Classification)** | Puts Delhi NCR air quality into Good, Poor and Bad health-risk tiers. 92% accuracy with XGBoost. | Python, XGBoost, scikit-learn, pandas |
+| **[ML-Enhanced MAC Protocol](https://github.com/mayankmalik263/ML-Enhanced-Dynamic-MAC-Protocol-Optimization)** | Discrete-event simulator for Slotted ALOHA and CSMA/CA. A Random Forest switches the protocol live. 0.29% collision rate at 17,000+ packets per second. I led a team of 5. | Python, SimPy, scikit-learn |
+| **[IMC Prosperity Trading Bot](https://github.com/mayankmalik263/IMC_Prosperity_Trading_Bot)** | Algorithmic trading bot with safe mid-price handling, dynamic thresholds and queue-priority logic. | Python |
+| **[Jade 2D Game Engine](https://github.com/mayankmalik263/Game-Engine-In-Java)** | 2D game engine from scratch: entity component system, OpenGL batch rendering, Dear ImGui editor, JBox2D physics. | Java, OpenGL, LWJGL |
 
 ---
 
-### [ML Framework for AQI Classification](https://github.com/mayankmalik263/ML-Framework-for-Air-Quality-Index-AQI-Classification)
-End-to-end ML pipeline classifying Delhi NCR Air Quality Index into health-risk categories using XGBoost. Improved accuracy from ~57% to 98% through data harmonization and hyperparameter optimization. Includes an interactive CLI for real-time prediction.
+## Experience
 
-`Python` `XGBoost` `scikit-learn` `Pandas`
-
----
-
-### [IMC Prosperity Trading Bot](https://github.com/mayankmalik263/IMC_Prosperity_Trading_Bot)
-Algorithmic trading bot for the IMC Prosperity challenge. Implements safe mid-price handling, dynamic execution thresholds, and queue-priority logic for profitable trade execution.
-
-`Python` `Algorithmic Trading`
+- **KASA Traders**, Tech Intern (Nov 2026 to now). Dubai trading company for textile and furniture supply.
+- **Launch7**, CRO & Head of Internal Systems (Aug to Sep 2026). Built [launch7.in](https://launch7.in) (about 15 pages), a Supabase backend with edge functions and Resend email, and an internal admin panel with auth. Led the pivot to the CapabilityPacks product.
+- **SYNK**, Artificial Intelligence Intern (Sep 2026).
+- **Newcycl**, Full Stack Intern (Jun to Jul 2026). Named **one of the 2 top-performing interns** in a cohort with students from IITs and NITs. Shipped 2 production websites, mostly solo: [rawbin.in](https://rawbin.in) (Next.js 14, Instagram Graph API, full SEO rework) and the Newcycl company site (Vite + React).
 
 ---
 
-### [2D Game Engine in Java](https://github.com/mayankmalik263/Game-Engine-In-Java)
-Custom 2D game engine built from scratch featuring a complete Entity Component System, batch rendering with OpenGL, an integrated Dear ImGui editor with docking, JBox2D physics, and GSON-based scene serialization.
+## Leadership
 
-`Java` `OpenGL` `JBox2D`
-
----
-
-## 📊 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=mayankmalik263&theme=shadow_blue&hide_border=false&include_all_commits=true&count_private=true)
-![](https://streak-stats.demolab.com/?user=mayankmalik263&theme=shadow_blue&hide_border=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=mayankmalik263&theme=shadow_blue&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+- **Vice President**, UPES IET Community. As PR & Sponsorship Head, I built a 13-member team from zero and closed **Unstop** as "Powered By" sponsor.
+- **Lead Enabler**, UPES. Bridge between the Career Services Department and about 100 AIML students in the SAMARTH internship program.
+- **Senior Mentor**, UPES. Supervise the SRIJAN internship cycle for about 60 first-year students.
+- **Class Representative**, B.Tech CSE (Aug 2024 to Dec 2025), for a class of about 60 students.
+- **Head Boy**, Model School Rohtak, for about 1,160 students.
 
 ---
 
-## 🎖 Recognition
+## Tech stack
 
-- **Intern @ NewCycl** — building Rawbin, an electric home composting IoT device (June 2026)
-- **PR & Sponsorship Head** — UPES IET Community + IEEE Computational Intelligence Society Student Chapter
-- **Lead Enabler & Senior Mentor** — managing ~100 students across SAMARTH and SRIJAN programs at UPES
-- **IIT Roorkee E&ICT Academy** — Data Science & AI Program (March–November 2026)
-- **Head Boy** — Model School Rohtak, representing 1,160+ students (2023–2024)
-
----
-
-### ✍️ Random Dev Quote
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+**AI / ML:** Python · scikit-learn · XGBoost · pandas · LangGraph · Claude API · MCP · RAG
+**Web:** TypeScript · Next.js · React · Tailwind CSS · FastAPI · Node.js · Capacitor
+**Data & cloud:** Supabase · PostgreSQL · SQLite · MongoDB · Firebase · Vercel
+**Other:** Java · C · C++ · Git · Playwright
 
 ---
 
-![Profile Views](https://komarev.com/ghpvc/?username=mayankmalik263&color=0e75b6&style=for-the-badge&label=PROFILE+VIEWS)
+## Certifications
+
+AWS Summit India · Google Cloud Skill Badge: Introduction to Generative AI · Prompt Engineering for Everyone · Goldman Sachs Internal Audit Job Simulation
