@@ -131,7 +131,7 @@ I build AI products end to end: the model, the backend, and the interface that p
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🌫️ **[AQI Classification](https://github.com/mayankmalik263/ML-Framework-for-Air-Quality-Index-AQI-Classification)** | Puts Delhi NCR air quality into Good, Poor and Bad health-risk tiers. 92% accuracy with XGBoost. | Python, XGBoost, scikit-learn |
+| 🌫️ **[AQI Classification](https://github.com/mayankmalik263/ML-Framework-for-Air-Quality-Index-AQI-Classification)** | Puts Delhi NCR air quality into Good, Poor and Bad health-risk tiers. 98.7% accuracy with XGBoost. | Python, XGBoost, scikit-learn |
 | 📶 **[ML-Enhanced MAC Protocol](https://github.com/mayankmalik263/ML-Enhanced-Dynamic-MAC-Protocol-Optimization)** | Discrete-event simulator for Slotted ALOHA and CSMA/CA. A Random Forest switches the protocol live: 0.29% collisions at 17,000+ packets per second. I led a team of 5. | Python, SimPy, scikit-learn |
 | 🎓 **[Zero to Modern AI](https://github.com/mayankmalik263/Academic-OS-Web-app)** · [live](https://learn-ai-os.vercel.app) | Gamified, multi-user platform to learn modern AI, with XP, streaks and cloud sync. | TypeScript, Supabase |
 | 💹 **[IMC Prosperity Trading Bot](https://github.com/mayankmalik263/IMC_Prosperity_Trading_Bot)** | Algorithmic trading bot with safe mid-price handling, dynamic thresholds and queue-priority logic. | Python |
