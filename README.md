@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mayankmalik.vercel.app"><img src="https://img.shields.io/badge/Portfolio-mayankmalik.vercel.app-D97757?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://mayankmalik.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-mayankmalik.is--a.dev-D97757?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/mayankmalik263"><img src="https://img.shields.io/badge/LinkedIn-mayankmalik263-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:mayankmalik263@gmail.com"><img src="https://img.shields.io/badge/Email-mayankmalik263%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
